@@ -1,0 +1,41 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>NeuralForce — Homepage concepts</title><meta name="theme-color" content="#09131d"><link rel="icon" href="concepts/assets/brand.svg"><style>
+@font-face{font-family:Barlow;src:url(concepts/assets/barlow-400.woff2)}@font-face{font-family:Display;src:url(concepts/assets/barlow-semi-condensed-700.woff2)}
+*{box-sizing:border-box}html,body{overflow-x:clip}body{margin:0;background:#0a151e;color:#edf3f7;font:18px/1.5 Barlow,sans-serif}main{max-width:1500px;margin:auto;padding:clamp(24px,5vw,78px)}header{display:flex;align-items:center;gap:10px;font-size:22px;font-weight:bold;border-bottom:1px solid #304452;padding-bottom:28px}header img{width:36px}h1{font:clamp(42px,6vw,84px)/1 Display,sans-serif;letter-spacing:-.04em;margin:64px 0 14px}p{color:#b5c3cf}section{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,2.3vw,36px);margin-top:48px}article{border-top:2px solid #a7cfe1;padding-top:20px}article:first-child{border-color:#f1c755}article:last-child{border-color:#cabe97}article h2{font:32px/1.15 Display,sans-serif;margin:22px 0 6px}article p{margin:0 0 20px}a{color:inherit;text-underline-offset:5px}a:focus-visible{outline:3px solid #f1c755;outline-offset:4px}a:hover{color:#f1c755}article img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top;border:1px solid #304452;display:block}article a:has(img){display:block}@media(max-width:750px){section{grid-template-columns:1fr}h1{margin-top:40px}}
+.preview-frame{position:relative}.preview-frame a,.preview-frame video{display:block;width:100%}.preview-frame video{height:auto;aspect-ratio:1.6;background:#09151c;border:1px solid #304452}
+.motion-preview{position:absolute;right:8px;bottom:8px;min-height:38px;display:inline-flex;align-items:center;gap:6px;padding:6px 10px;background:#09151c;color:#e9f2f4;border:1px solid #8096a2;border-radius:2px;cursor:pointer;font:600 .86rem/1 Barlow,sans-serif}
+.motion-preview[hidden]{display:none}.motion-preview svg{width:14px;height:14px}.motion-preview .play{fill:currentColor}.motion-preview .pause{fill:none;stroke:currentColor;stroke-width:2;display:none}.motion-preview.playing .play{display:none}.motion-preview.playing .pause{display:block}.motion-preview:hover{color:#f1c755;border-color:#f1c755}.motion-preview:focus-visible{outline:3px solid #f1c755;outline-offset:3px}@media(pointer:coarse){.motion-preview{min-height:44px}}
+</style></head><body><main><header><img src="concepts/assets/brand.svg" alt="">NeuralForce</header><h1>Homepage concepts</h1><p>Play a motion preview, or open a concept to try it yourself.</p><section>
+<article>
+  <div class="preview-frame">
+    <a href="concepts/signal-room.html" aria-label="Open Signal Room">
+      <video muted playsinline preload="none" poster="previews/signal-room.webp" width="960" height="600" aria-hidden="true" data-source="previews/signal-room.webm"></video>
+    </a>
+    <button class="motion-preview" type="button" hidden aria-label="Play Signal Room motion preview">
+      <svg viewBox="0 0 18 18" aria-hidden="true"><path class="play" d="M5 3v12l10-6z"/><path class="pause" d="M5 3v12m7-12v12"/></svg><span>Play motion</span>
+    </button>
+  </div>
+  <h2><a href="concepts/signal-room.html">Signal Room</a></h2><p>Tune a rotating routing instrument to a sales, support or dispatch handoff.</p>
+</article>
+<article>
+  <div class="preview-frame">
+    <a href="concepts/dispatch-board.html" aria-label="Open Dispatch Board">
+      <video muted playsinline preload="none" poster="previews/dispatch-board.webp" width="960" height="600" aria-hidden="true" data-source="previews/dispatch-board.webm"></video>
+    </a>
+    <button class="motion-preview" type="button" hidden aria-label="Play Dispatch Board motion preview">
+      <svg viewBox="0 0 18 18" aria-hidden="true"><path class="play" d="M5 3v12l10-6z"/><path class="pause" d="M5 3v12m7-12v12"/></svg><span>Play motion</span>
+    </button>
+  </div>
+  <h2><a href="concepts/dispatch-board.html">Dispatch Board</a></h2><p>Trace a request through the agent’s work to the person who approves it.</p>
+</article>
+<article>
+  <div class="preview-frame">
+    <a href="concepts/architects-desk.html" aria-label="Open Architect’s Desk">
+      <video muted playsinline preload="none" poster="previews/architects-desk.webp" width="960" height="600" aria-hidden="true" data-source="previews/architects-desk.webm"></video>
+    </a>
+    <button class="motion-preview" type="button" hidden aria-label="Play Architect’s Desk motion preview">
+      <svg viewBox="0 0 18 18" aria-hidden="true"><path class="play" d="M5 3v12l10-6z"/><path class="pause" d="M5 3v12m7-12v12"/></svg><span>Play motion</span>
+    </button>
+  </div>
+  <h2><a href="concepts/architects-desk.html">Architect’s Desk</a></h2><p>Unfold a dispatch drawing and carry the example into a project brief.</p>
+</article>
+</section></main><script src="previews.js" defer></script></body></html>
