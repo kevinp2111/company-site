@@ -1,0 +1,17 @@
+:root {
+  --color-paper:#08131c; --color-paper-2:#0e202d; --color-paper-3:#132b39;
+  --color-ink:#e3ebee; --color-ink-2:#b8cbd3; --color-muted:#9bb0bf;
+  --color-rule:#304653; --color-subrule:#1b3242; --color-accent:#f4c953;
+  --color-accent-ink:#151b1a; --color-focus:#62dced; --cyan:#63d3e7; --coral:#e87961;
+  --tile:#254761; --tile-mid:#305574; --tile-light:#366580; --frame:#142c3e; --fine:#6c899c;
+  --light-paper:#dce7e7; --light-ink:#152c35; --light-muted:#37545c; --light-rule:#9eafb3;
+  --studio-paper:#0e1e24; --studio-rule:#3a4e52; --studio-cream:#f2eddb; --studio-accent:#edca75;
+  --font-display:"Barlow Semi Condensed","Arial Narrow",sans-serif;
+  --font-body:"Barlow",Arial,sans-serif; --font-serif:"Cormorant Garamond",Georgia,serif;
+  --space-3xl:40px; --text-md:1rem; --container:1500px; --gutter:clamp(24px,5vw,78px);
+  --font-outlier:var(--font-body); --radius-card:2px; --dur-short:140ms; --gap:clamp(20px,3vw,48px);
+}
+@font-face {font-family:"Barlow";src:url("assets/barlow-400.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face {font-family:"Barlow";src:url("assets/barlow-600.woff2") format("woff2");font-weight:600 900;font-display:swap}
+@font-face {font-family:"Barlow Semi Condensed";src:url("assets/barlow-semi-condensed-700.woff2") format("woff2");font-weight:700;font-display:swap}
+@font-face {font-family:"Cormorant Garamond";src:url("assets/cormorant-garamond-500.woff2") format("woff2");font-weight:500;font-display:swap}

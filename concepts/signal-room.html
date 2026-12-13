@@ -1,0 +1,616 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="theme-color" content="#09131d">
+    <meta name="description" content="NeuralForce designs custom AI agents for sales outreach, support, dispatch and scheduling.">
+    <title>NeuralForce | Signal Room</title>
+    <link rel="icon" href="assets/brand.svg">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="signal-room.css">
+    <script defer src="signal-room.js"></script>
+    <script src="interactions.js" defer>
+    </script>
+    <noscript>
+      <style>.route-picker,.save-brief{display:none}</style>
+    </noscript>
+  </head>
+  <body class="signal" id="top">
+    <a class="skip" href="#main">Skip to content</a>
+    <div class="signal-shell">
+      <header class="rail">
+        <div class="rail-id">
+          <a class="brand" href="#top" aria-label="NeuralForce home">
+            <svg class="mark" viewBox="0 0 40 30" aria-hidden="true">
+              <path d="M2 24 11 5h5l9 14 7-14h5L26 28h-4L12 13 6 26H2z" fill="currentColor"/>
+              <path d="m15 3 4-1 5 8-2 5z" fill="currentColor"/>
+            </svg>
+            <span>NeuralForce</span>
+          </a>
+          <p>AI architecture</p>
+        </div>
+        <nav class="rail-nav" aria-label="Main navigation">
+          <a href="#top" aria-current="location">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="9"/>
+              <circle cx="12" cy="12" r="3"/>
+            </svg>Overview</a>
+            <a href="#workflows">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M3 6h7v5H3zM14 4h7v5h-7zM10 16h8v5h-8zM7 11v3h7v2m3-7v5h-3"/>
+              </svg>Workflows</a>
+              <a href="#approach">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="m3 16 3-9 11-4 4 5-4 11-9 2zM6 7l11 12M17 3 8 21"/>
+                </svg>Approach</a>
+                <a href="#brief">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M6 3h9l4 4v14H6zM15 3v5h4M9 12h7M9 16h5"/>
+                  </svg>Project brief</a>
+                </nav>
+                <div class="rail-tail">
+                  <span class="rail-rule">
+                  </span>
+                  <a href="../index.html">Compare concepts</a>
+                </div>
+                <details class="mobile-menu">
+                  <summary aria-label="Navigation menu">
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M3 7h18M3 12h18M3 17h18"/>
+                    </svg>
+                  </summary>
+                  <nav aria-label="Mobile navigation">
+                    <a href="#top">Overview</a>
+                    <a href="#workflows">Workflows</a>
+                    <a href="#approach">Approach</a>
+                    <a href="#brief">Project brief</a>
+                  </nav>
+                </details>
+              </header>
+              <div class="signal-content">
+                <main id="main">
+                  <section class="signal-hero" data-channel="dispatch">
+                    <div class="signal-intro">
+                      <h1>AI for the <br>work between <br>systems.</h1>
+                      <p>I design AI agents to carry work from first contact to the person who makes the call.</p>
+                      <a class="button focus-button" href="#workflows">
+                        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                          <circle cx="12" cy="12" r="9"/>
+                          <circle cx="12" cy="12" r="3"/>
+                        </svg>Explore workflows</a> <a class="signal-project" href="#brief">Start a brief</a>
+                      </div>
+                      <figure class="signal-figure">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="orbital-map" viewBox="0 0 600 550" role="group" aria-labelledby="or-title or-desc">
+                          <title id="or-title">Agent routing schematic</title>
+                          <desc id="or-desc">Example routes for sales outreach, support intake, and field dispatch radiate from one agent core.</desc>
+                          <circle cx="280" cy="272" r="44" class="orbit-rule "/>
+                          <circle cx="280" cy="272" r="65" class="orbit-rule "/>
+                          <circle cx="280" cy="272" r="83" class="orbit-rule "/>
+                          <circle cx="280" cy="272" r="103" class="orbit-rule "/>
+                          <circle cx="280" cy="272" r="119" class="orbit-rule "/>
+                          <circle cx="280" cy="272" r="125" class="orbit-rule "/>
+                          <circle cx="280" cy="272" r="133" class="orbit-rule "/>
+                          <circle cx="280" cy="272" r="145" class="orbit-rule "/>
+                          <circle cx="280" cy="272" r="151" class="orbit-rule "/>
+                          <circle cx="280" cy="272" r="160" class="orbit-rule "/>
+                          <circle cx="280" cy="272" r="167" class="orbit-rule "/>
+                          <circle cx="280" cy="272" r="176" class="orbit-rule "/>
+                          <circle cx="280" cy="272" r="185" class="orbit-rule "/>
+                          <circle cx="280" cy="272" r="193" class="orbit-rule "/>
+                          <circle cx="280" cy="272" r="207" class="orbit-rule "/>
+                          <circle cx="280" cy="272" r="210" class="orbit-rule "/>
+                          <circle cx="280" cy="272" r="221" class="orbit-rule "/>
+                          <circle cx="280" cy="272" r="235" class="orbit-rule soft-line"/>
+                          <circle cx="280" cy="272" r="258" class="orbit-rule soft-line"/>
+                          <path d="M404.0 272.0L496.0 272.0" class="orbit-spoke" />
+                          <path d="M494.0 272.0L502.0 272.0" class="orbit-tick" />
+                          <path d="M403.53 282.81L475.25 289.08" class="orbit-spoke" />
+                          <path d="M497.17 291.0L501.16 291.35" class="orbit-tick" />
+                          <path d="M402.12 293.53L473.02 306.04" class="orbit-spoke" />
+                          <path d="M494.69 309.86L498.63 310.55" class="orbit-tick" />
+                          <path d="M399.77 304.09L469.32 322.73" class="orbit-spoke" />
+                          <path d="M486.71 327.39L494.44 329.46" class="orbit-tick" />
+                          <path d="M396.52 314.41L464.18 339.04" class="orbit-spoke" />
+                          <path d="M484.85 346.56L488.61 347.93" class="orbit-tick" />
+                          <path d="M392.38 324.4L457.64 354.83" class="orbit-spoke" />
+                          <path d="M477.58 364.13L481.2 365.82" class="orbit-tick" />
+                          <path d="M387.39 334.0L467.06 380.0" class="orbit-spoke" />
+                          <path d="M465.33 379.0L472.26 383.0" class="orbit-tick" />
+                          <path d="M381.57 343.12L440.55 384.42" class="orbit-spoke" />
+                          <path d="M458.58 397.04L461.85 399.33" class="orbit-tick" />
+                          <path d="M374.99 351.71L430.14 397.99" class="orbit-spoke" />
+                          <path d="M447.0 412.13L450.06 414.7" class="orbit-tick" />
+                          <path d="M367.68 359.68L418.59 410.59" class="orbit-spoke" />
+                          <path d="M431.32 423.32L436.98 428.98" class="orbit-tick" />
+                          <path d="M359.71 366.99L405.99 422.14" class="orbit-spoke" />
+                          <path d="M420.13 439.0L422.7 442.06" class="orbit-tick" />
+                          <path d="M351.12 373.57L392.42 432.55" class="orbit-spoke" />
+                          <path d="M405.04 450.58L407.33 453.85" class="orbit-tick" />
+                          <path d="M342.0 379.39L388.0 459.06" class="orbit-spoke" />
+                          <path d="M387.0 457.33L391.0 464.26" class="orbit-tick" />
+                          <path d="M332.4 384.38L362.83 449.64" class="orbit-spoke" />
+                          <path d="M372.13 469.58L373.82 473.2" class="orbit-tick" />
+                          <path d="M322.41 388.52L347.04 456.18" class="orbit-spoke" />
+                          <path d="M354.56 476.85L355.93 480.61" class="orbit-tick" />
+                          <path d="M312.09 391.77L330.73 461.32" class="orbit-spoke" />
+                          <path d="M335.39 478.71L337.46 486.44" class="orbit-tick" />
+                          <path d="M301.53 394.12L314.04 465.02" class="orbit-spoke" />
+                          <path d="M317.86 486.69L318.55 490.63" class="orbit-tick" />
+                          <path d="M290.81 395.53L297.08 467.25" class="orbit-spoke" />
+                          <path d="M299.0 489.17L299.35 493.16" class="orbit-tick" />
+                          <path d="M280.0 396.0L280.0 488.0" class="orbit-spoke" />
+                          <path d="M280.0 486.0L280.0 494.0" class="orbit-tick" />
+                          <path d="M269.19 395.53L262.92 467.25" class="orbit-spoke" />
+                          <path d="M261.0 489.17L260.65 493.16" class="orbit-tick" />
+                          <path d="M258.47 394.12L245.96 465.02" class="orbit-spoke" />
+                          <path d="M242.14 486.69L241.45 490.63" class="orbit-tick" />
+                          <path d="M247.91 391.77L229.27 461.32" class="orbit-spoke" />
+                          <path d="M224.61 478.71L222.54 486.44" class="orbit-tick" />
+                          <path d="M237.59 388.52L212.96 456.18" class="orbit-spoke" />
+                          <path d="M205.44 476.85L204.07 480.61" class="orbit-tick" />
+                          <path d="M227.6 384.38L197.17 449.64" class="orbit-spoke" />
+                          <path d="M187.87 469.58L186.18 473.2" class="orbit-tick" />
+                          <path d="M218.0 379.39L172.0 459.06" class="orbit-spoke" />
+                          <path d="M173.0 457.33L169.0 464.26" class="orbit-tick" />
+                          <path d="M208.88 373.57L167.58 432.55" class="orbit-spoke" />
+                          <path d="M154.96 450.58L152.67 453.85" class="orbit-tick" />
+                          <path d="M200.29 366.99L154.01 422.14" class="orbit-spoke" />
+                          <path d="M139.87 439.0L137.3 442.06" class="orbit-tick" />
+                          <path d="M192.32 359.68L141.41 410.59" class="orbit-spoke" />
+                          <path d="M128.68 423.32L123.02 428.98" class="orbit-tick" />
+                          <path d="M185.01 351.71L129.86 397.99" class="orbit-spoke" />
+                          <path d="M113.0 412.13L109.94 414.7" class="orbit-tick" />
+                          <path d="M178.43 343.12L119.45 384.42" class="orbit-spoke" />
+                          <path d="M101.42 397.04L98.15 399.33" class="orbit-tick" />
+                          <path d="M172.61 334.0L92.94 380.0" class="orbit-spoke" />
+                          <path d="M94.67 379.0L87.74 383.0" class="orbit-tick" />
+                          <path d="M167.62 324.4L102.36 354.83" class="orbit-spoke" />
+                          <path d="M82.42 364.13L78.8 365.82" class="orbit-tick" />
+                          <path d="M163.48 314.41L95.82 339.04" class="orbit-spoke" />
+                          <path d="M75.15 346.56L71.39 347.93" class="orbit-tick" />
+                          <path d="M160.23 304.09L90.68 322.73" class="orbit-spoke" />
+                          <path d="M73.29 327.39L65.56 329.46" class="orbit-tick" />
+                          <path d="M157.88 293.53L86.98 306.04" class="orbit-spoke" />
+                          <path d="M65.31 309.86L61.37 310.55" class="orbit-tick" />
+                          <path d="M156.47 282.81L84.75 289.08" class="orbit-spoke" />
+                          <path d="M62.83 291.0L58.84 291.35" class="orbit-tick" />
+                          <path d="M156.0 272.0L64.0 272.0" class="orbit-spoke" />
+                          <path d="M66.0 272.0L58.0 272.0" class="orbit-tick" />
+                          <path d="M156.47 261.19L84.75 254.92" class="orbit-spoke" />
+                          <path d="M62.83 253.0L58.84 252.65" class="orbit-tick" />
+                          <path d="M157.88 250.47L86.98 237.96" class="orbit-spoke" />
+                          <path d="M65.31 234.14L61.37 233.45" class="orbit-tick" />
+                          <path d="M160.23 239.91L90.68 221.27" class="orbit-spoke" />
+                          <path d="M73.29 216.61L65.56 214.54" class="orbit-tick" />
+                          <path d="M163.48 229.59L95.82 204.96" class="orbit-spoke" />
+                          <path d="M75.15 197.44L71.39 196.07" class="orbit-tick" />
+                          <path d="M167.62 219.6L102.36 189.17" class="orbit-spoke" />
+                          <path d="M82.42 179.87L78.8 178.18" class="orbit-tick" />
+                          <path d="M172.61 210.0L92.94 164.0" class="orbit-spoke" />
+                          <path d="M94.67 165.0L87.74 161.0" class="orbit-tick" />
+                          <path d="M178.43 200.88L119.45 159.58" class="orbit-spoke" />
+                          <path d="M101.42 146.96L98.15 144.67" class="orbit-tick" />
+                          <path d="M185.01 192.29L129.86 146.01" class="orbit-spoke" />
+                          <path d="M113.0 131.87L109.94 129.3" class="orbit-tick" />
+                          <path d="M192.32 184.32L141.41 133.41" class="orbit-spoke" />
+                          <path d="M128.68 120.68L123.02 115.02" class="orbit-tick" />
+                          <path d="M200.29 177.01L154.01 121.86" class="orbit-spoke" />
+                          <path d="M139.87 105.0L137.3 101.94" class="orbit-tick" />
+                          <path d="M208.88 170.43L167.58 111.45" class="orbit-spoke" />
+                          <path d="M154.96 93.42L152.67 90.15" class="orbit-tick" />
+                          <path d="M218.0 164.61L172.0 84.94" class="orbit-spoke" />
+                          <path d="M173.0 86.67L169.0 79.74" class="orbit-tick" />
+                          <path d="M227.6 159.62L197.17 94.36" class="orbit-spoke" />
+                          <path d="M187.87 74.42L186.18 70.8" class="orbit-tick" />
+                          <path d="M237.59 155.48L212.96 87.82" class="orbit-spoke" />
+                          <path d="M205.44 67.15L204.07 63.39" class="orbit-tick" />
+                          <path d="M247.91 152.23L229.27 82.68" class="orbit-spoke" />
+                          <path d="M224.61 65.29L222.54 57.56" class="orbit-tick" />
+                          <path d="M258.47 149.88L245.96 78.98" class="orbit-spoke" />
+                          <path d="M242.14 57.31L241.45 53.37" class="orbit-tick" />
+                          <path d="M269.19 148.47L262.92 76.75" class="orbit-spoke" />
+                          <path d="M261.0 54.83L260.65 50.84" class="orbit-tick" />
+                          <path d="M280.0 148.0L280.0 56.0" class="orbit-spoke" />
+                          <path d="M280.0 58.0L280.0 50.0" class="orbit-tick" />
+                          <path d="M290.81 148.47L297.08 76.75" class="orbit-spoke" />
+                          <path d="M299.0 54.83L299.35 50.84" class="orbit-tick" />
+                          <path d="M301.53 149.88L314.04 78.98" class="orbit-spoke" />
+                          <path d="M317.86 57.31L318.55 53.37" class="orbit-tick" />
+                          <path d="M312.09 152.23L330.73 82.68" class="orbit-spoke" />
+                          <path d="M335.39 65.29L337.46 57.56" class="orbit-tick" />
+                          <path d="M322.41 155.48L347.04 87.82" class="orbit-spoke" />
+                          <path d="M354.56 67.15L355.93 63.39" class="orbit-tick" />
+                          <path d="M332.4 159.62L362.83 94.36" class="orbit-spoke" />
+                          <path d="M372.13 74.42L373.82 70.8" class="orbit-tick" />
+                          <path d="M342.0 164.61L388.0 84.94" class="orbit-spoke" />
+                          <path d="M387.0 86.67L391.0 79.74" class="orbit-tick" />
+                          <path d="M351.12 170.43L392.42 111.45" class="orbit-spoke" />
+                          <path d="M405.04 93.42L407.33 90.15" class="orbit-tick" />
+                          <path d="M359.71 177.01L405.99 121.86" class="orbit-spoke" />
+                          <path d="M420.13 105.0L422.7 101.94" class="orbit-tick" />
+                          <path d="M367.68 184.32L418.59 133.41" class="orbit-spoke" />
+                          <path d="M431.32 120.68L436.98 115.02" class="orbit-tick" />
+                          <path d="M374.99 192.29L430.14 146.01" class="orbit-spoke" />
+                          <path d="M447.0 131.87L450.06 129.3" class="orbit-tick" />
+                          <path d="M381.57 200.88L440.55 159.58" class="orbit-spoke" />
+                          <path d="M458.58 146.96L461.85 144.67" class="orbit-tick" />
+                          <path d="M387.39 210.0L467.06 164.0" class="orbit-spoke" />
+                          <path d="M465.33 165.0L472.26 161.0" class="orbit-tick" />
+                          <path d="M392.38 219.6L457.64 189.17" class="orbit-spoke" />
+                          <path d="M477.58 179.87L481.2 178.18" class="orbit-tick" />
+                          <path d="M396.52 229.59L464.18 204.96" class="orbit-spoke" />
+                          <path d="M484.85 197.44L488.61 196.07" class="orbit-tick" />
+                          <path d="M399.77 239.91L469.32 221.27" class="orbit-spoke" />
+                          <path d="M486.71 216.61L494.44 214.54" class="orbit-tick" />
+                          <path d="M402.12 250.47L473.02 237.96" class="orbit-spoke" />
+                          <path d="M494.69 234.14L498.63 233.45" class="orbit-tick" />
+                          <path d="M403.53 261.19L475.25 254.92" class="orbit-spoke" />
+                          <path d="M497.17 253.0L501.16 252.65" class="orbit-tick" />
+                          <g class="calibration"><path d="M520.00 272.00L527.00 272.00 M519.85 280.38L521.85 280.45 M519.42 288.74L521.41 288.88 M518.69 297.09L520.67 297.30 M517.66 305.40L519.64 305.68 M516.35 313.68L520.29 314.37 M514.76 321.90L516.71 322.31 M512.87 330.06L514.81 330.55 M510.70 338.15L512.63 338.70 M508.25 346.16L510.16 346.78 M505.53 354.08L509.28 355.45 M502.52 361.91L504.38 362.65 M499.25 369.62L501.08 370.43 M495.71 377.21L497.51 378.09 M491.91 384.67L493.67 385.61 M487.85 392.00L493.91 395.50 M483.53 399.18L485.23 400.24 M478.97 406.21L480.63 407.32 M474.16 413.07L475.78 414.24 M469.12 419.76L470.70 420.99 M463.85 426.27L466.91 428.84 M458.35 432.59L459.84 433.93 M452.64 438.72L454.08 440.11 M446.72 444.64L448.11 446.08 M440.59 450.35L441.93 451.84 M434.27 455.85L436.84 458.91 M427.76 461.12L428.99 462.70 M421.07 466.16L422.24 467.78 M414.21 470.97L415.32 472.63 M407.18 475.53L408.24 477.23 M400.00 479.85L403.50 485.91 M392.67 483.91L393.61 485.67 M385.21 487.71L386.09 489.51 M377.62 491.25L378.43 493.08 M369.91 494.52L370.65 496.38 M362.08 497.53L363.45 501.28 M354.16 500.25L354.78 502.16 M346.15 502.70L346.70 504.63 M338.06 504.87L338.55 506.81 M329.90 506.76L330.31 508.71 M321.68 508.35L322.37 512.29 M313.40 509.66L313.68 511.64 M305.09 510.69L305.30 512.67 M296.74 511.42L296.88 513.41 M288.38 511.85L288.45 513.85 M280.00 512.00L280.00 519.00 M271.62 511.85L271.55 513.85 M263.26 511.42L263.12 513.41 M254.91 510.69L254.70 512.67 M246.60 509.66L246.32 511.64 M238.32 508.35L237.63 512.29 M230.10 506.76L229.69 508.71 M221.94 504.87L221.45 506.81 M213.85 502.70L213.30 504.63 M205.84 500.25L205.22 502.16 M197.92 497.53L196.55 501.28 M190.09 494.52L189.35 496.38 M182.38 491.25L181.57 493.08 M174.79 487.71L173.91 489.51 M167.33 483.91L166.39 485.67 M160.00 479.85L156.50 485.91 M152.82 475.53L151.76 477.23 M145.79 470.97L144.68 472.63 M138.93 466.16L137.76 467.78 M132.24 461.12L131.01 462.70 M125.73 455.85L123.16 458.91 M119.41 450.35L118.07 451.84 M113.28 444.64L111.89 446.08 M107.36 438.72L105.92 440.11 M101.65 432.59L100.16 433.93 M96.15 426.27L93.09 428.84 M90.88 419.76L89.30 420.99 M85.84 413.07L84.22 414.24 M81.03 406.21L79.37 407.32 M76.47 399.18L74.77 400.24 M72.15 392.00L66.09 395.50 M68.09 384.67L66.33 385.61 M64.29 377.21L62.49 378.09 M60.75 369.62L58.92 370.43 M57.48 361.91L55.62 362.65 M54.47 354.08L50.72 355.45 M51.75 346.16L49.84 346.78 M49.30 338.15L47.37 338.70 M47.13 330.06L45.19 330.55 M45.24 321.90L43.29 322.31 M43.65 313.68L39.71 314.37 M42.34 305.40L40.36 305.68 M41.31 297.09L39.33 297.30 M40.58 288.74L38.59 288.88 M40.15 280.38L38.15 280.45 M40.00 272.00L33.00 272.00 M40.15 263.62L38.15 263.55 M40.58 255.26L38.59 255.12 M41.31 246.91L39.33 246.70 M42.34 238.60L40.36 238.32 M43.65 230.32L39.71 229.63 M45.24 222.10L43.29 221.69 M47.13 213.94L45.19 213.45 M49.30 205.85L47.37 205.30 M51.75 197.84L49.84 197.22 M54.47 189.92L50.72 188.55 M57.48 182.09L55.62 181.35 M60.75 174.38L58.92 173.57 M64.29 166.79L62.49 165.91 M68.09 159.33L66.33 158.39 M72.15 152.00L66.09 148.50 M76.47 144.82L74.77 143.76 M81.03 137.79L79.37 136.68 M85.84 130.93L84.22 129.76 M90.88 124.24L89.30 123.01 M96.15 117.73L93.09 115.16 M101.65 111.41L100.16 110.07 M107.36 105.28L105.92 103.89 M113.28 99.36L111.89 97.92 M119.41 93.65L118.07 92.16 M125.73 88.15L123.16 85.09 M132.24 82.88L131.01 81.30 M138.93 77.84L137.76 76.22 M145.79 73.03L144.68 71.37 M152.82 68.47L151.76 66.77 M160.00 64.15L156.50 58.09 M167.33 60.09L166.39 58.33 M174.79 56.29L173.91 54.49 M182.38 52.75L181.57 50.92 M190.09 49.48L189.35 47.62 M197.92 46.47L196.55 42.72 M205.84 43.75L205.22 41.84 M213.85 41.30L213.30 39.37 M221.94 39.13L221.45 37.19 M230.10 37.24L229.69 35.29 M238.32 35.65L237.63 31.71 M246.60 34.34L246.32 32.36 M254.91 33.31L254.70 31.33 M263.26 32.58L263.12 30.59 M271.62 32.15L271.55 30.15 M280.00 32.00L280.00 25.00 M288.38 32.15L288.45 30.15 M296.74 32.58L296.88 30.59 M305.09 33.31L305.30 31.33 M313.40 34.34L313.68 32.36 M321.68 35.65L322.37 31.71 M329.90 37.24L330.31 35.29 M338.06 39.13L338.55 37.19 M346.15 41.30L346.70 39.37 M354.16 43.75L354.78 41.84 M362.08 46.47L363.45 42.72 M369.91 49.48L370.65 47.62 M377.62 52.75L378.43 50.92 M385.21 56.29L386.09 54.49 M392.67 60.09L393.61 58.33 M400.00 64.15L403.50 58.09 M407.18 68.47L408.24 66.77 M414.21 73.03L415.32 71.37 M421.07 77.84L422.24 76.22 M427.76 82.88L428.99 81.30 M434.27 88.15L436.84 85.09 M440.59 93.65L441.93 92.16 M446.72 99.36L448.11 97.92 M452.64 105.28L454.08 103.89 M458.35 111.41L459.84 110.07 M463.85 117.73L466.91 115.16 M469.12 124.24L470.70 123.01 M474.16 130.93L475.78 129.76 M478.97 137.79L480.63 136.68 M483.53 144.82L485.23 143.76 M487.85 152.00L493.91 148.50 M491.91 159.33L493.67 158.39 M495.71 166.79L497.51 165.91 M499.25 174.38L501.08 173.57 M502.52 182.09L504.38 181.35 M505.53 189.92L509.28 188.55 M508.25 197.84L510.16 197.22 M510.70 205.85L512.63 205.30 M512.87 213.94L514.81 213.45 M514.76 222.10L516.71 221.69 M516.35 230.32L520.29 229.63 M517.66 238.60L519.64 238.32 M518.69 246.91L520.67 246.70 M519.42 255.26L521.41 255.12 M519.85 263.62L521.85 263.55" /></g>
+<g class="keep-motion rotor rotor-outer">
+<path d="M486.0 272.0 A206 206 0 0 1 484.98 292.46 L475.03 291.47 A196 196 0 0 0 476.0 272.0Z" class="metal-2" />
+                          <path d="M484.79 294.27 A206 206 0 0 1 481.57 314.5 L472.76 312.65 A197 197 0 0 0 475.85 293.3Z" class="metal-1" />
+                          <path d="M481.18 316.28 A206 206 0 0 1 475.79 336.05 L467.24 333.25 A197 197 0 0 0 472.39 314.35Z" class="metal-1" />
+                          <path d="M475.22 337.78 A206 206 0 0 1 467.72 356.84 L459.52 353.13 A197 197 0 0 0 466.69 334.9Z" class="metal-3" />
+                          <path d="M466.96 358.5 A206 206 0 0 1 457.45 376.64 L449.69 372.07 A197 197 0 0 0 458.79 354.72Z" class="metal-1" />
+                          <path d="M456.51 378.2 A206 206 0 0 1 445.09 395.21 L437.08 389.23 A196 196 0 0 0 447.94 373.05Z" class="metal-1" />
+                          <path d="M444.0 396.67 A206 206 0 0 1 430.8 412.34 L424.21 406.21 A197 197 0 0 0 436.83 391.22Z" class="metal-1" />
+                          <path d="M429.56 413.67 A206 206 0 0 1 414.75 427.82 L408.86 421.01 A197 197 0 0 0 423.02 407.48Z" class="metal-2" />
+                          <path d="M413.36 429.01 A206 206 0 0 1 397.11 441.47 L391.99 434.07 A197 197 0 0 0 407.54 422.15Z" class="metal-2" />
+                          <path d="M395.6 442.5 A206 206 0 0 1 378.1 453.14 L373.81 445.23 A197 197 0 0 0 390.55 435.05Z" class="metal-1" />
+                          <path d="M376.49 454.0 A206 206 0 0 1 357.94 462.69 L354.16 453.43 A196 196 0 0 0 371.81 445.17Z" class="metal-1" />
+                          <path d="M356.25 463.37 A206 206 0 0 1 336.86 470.0 L334.38 461.35 A197 197 0 0 0 352.92 455.01Z" class="metal-2" />
+                          <path d="M335.11 470.49 A206 206 0 0 1 315.12 474.98 L313.59 466.12 A197 197 0 0 0 332.7 461.82Z" class="metal-2" />
+                          <path d="M313.33 475.29 A206 206 0 0 1 292.97 477.59 L292.41 468.61 A197 197 0 0 0 311.87 466.4Z" class="metal-3" />
+                          <path d="M291.15 477.7 A206 206 0 0 1 270.67 477.79 L271.08 468.8 A197 197 0 0 0 290.67 468.71Z" class="metal-1" />
+                          <path d="M268.85 477.7 A206 206 0 0 1 248.47 475.57 L250.0 465.69 A196 196 0 0 0 269.39 467.71Z" class="metal-1" />
+                          <path d="M246.67 475.29 A206 206 0 0 1 226.65 470.97 L228.98 462.28 A197 197 0 0 0 248.13 466.4Z" class="metal-2" />
+                          <path d="M224.89 470.49 A206 206 0 0 1 205.45 464.04 L208.7 455.65 A197 197 0 0 0 227.3 461.82Z" class="metal-1" />
+                          <path d="M203.75 463.37 A206 206 0 0 1 185.12 454.85 L189.27 446.86 A197 197 0 0 0 207.08 455.01Z" class="metal-1" />
+                          <path d="M183.51 454.0 A206 206 0 0 1 165.91 443.52 L170.89 436.03 A197 197 0 0 0 187.72 446.05Z" class="metal-1" />
+                          <path d="M164.4 442.5 A206 206 0 0 1 148.03 430.18 L154.44 422.5 A196 196 0 0 0 170.01 434.23Z" class="metal-1" />
+                          <path d="M146.64 429.01 A206 206 0 0 1 131.7 414.98 L138.18 408.74 A197 197 0 0 0 152.46 422.15Z" class="metal-1" />
+                          <path d="M130.44 413.67 A206 206 0 0 1 117.11 398.11 L124.23 392.6 A197 197 0 0 0 136.98 407.48Z" class="metal-3" />
+                          <path d="M116.0 396.67 A206 206 0 0 1 104.43 379.76 L112.1 375.05 A197 197 0 0 0 123.17 391.22Z" class="metal-2" />
+                          <path d="M103.49 378.2 A206 206 0 0 1 93.81 360.15 L101.95 356.3 A197 197 0 0 0 111.2 373.56Z" class="metal-1" />
+                          <path d="M93.04 358.5 A206 206 0 0 1 85.37 339.5 L94.82 336.22 A196 196 0 0 0 102.12 354.3Z" class="metal-1" />
+                          <path d="M84.78 337.78 A206 206 0 0 1 79.22 318.06 L87.99 316.05 A197 197 0 0 0 93.31 334.9Z" class="metal-3" />
+                          <path d="M78.82 316.28 A206 206 0 0 1 75.41 296.08 L84.35 295.03 A197 197 0 0 0 87.61 314.35Z" class="metal-2" />
+                          <path d="M75.21 294.27 A206 206 0 0 1 74.01 273.82 L83.01 273.74 A197 197 0 0 0 84.15 293.3Z" class="metal-2" />
+                          <path d="M74.0 272.0 A206 206 0 0 1 75.02 251.54 L83.97 252.43 A197 197 0 0 0 83.0 272.0Z" class="metal-3" />
+                          <path d="M75.21 249.73 A206 206 0 0 1 78.43 229.5 L88.22 231.56 A196 196 0 0 0 85.15 250.81Z" class="metal-1" />
+                          <path d="M78.82 227.72 A206 206 0 0 1 84.21 207.95 L92.76 210.75 A197 197 0 0 0 87.61 229.65Z" class="metal-2" />
+                          <path d="M84.78 206.22 A206 206 0 0 1 92.28 187.16 L100.48 190.87 A197 197 0 0 0 93.31 209.1Z" class="metal-1" />
+                          <path d="M93.04 185.5 A206 206 0 0 1 102.55 167.36 L110.31 171.93 A197 197 0 0 0 101.21 189.28Z" class="metal-3" />
+                          <path d="M103.49 165.8 A206 206 0 0 1 114.91 148.79 L122.12 154.17 A197 197 0 0 0 111.2 170.44Z" class="metal-1" />
+                          <path d="M116.0 147.33 A206 206 0 0 1 129.2 131.66 L136.52 138.48 A196 196 0 0 0 123.97 153.39Z" class="metal-1" />
+                          <path d="M130.44 130.33 A206 206 0 0 1 145.25 116.18 L151.14 122.99 A197 197 0 0 0 136.98 136.52Z" class="metal-3" />
+                          <path d="M146.64 114.99 A206 206 0 0 1 162.89 102.53 L168.01 109.93 A197 197 0 0 0 152.46 121.85Z" class="metal-2" />
+                          <path d="M164.4 101.5 A206 206 0 0 1 181.9 90.86 L186.19 98.77 A197 197 0 0 0 169.45 108.95Z" class="metal-1" />
+                          <path d="M183.51 90.0 A206 206 0 0 1 202.06 81.31 L205.47 89.64 A197 197 0 0 0 187.72 97.95Z" class="metal-1" />
+                          <path d="M203.75 80.63 A206 206 0 0 1 223.14 74.0 L225.9 83.62 A196 196 0 0 0 207.45 89.92Z" class="metal-1" />
+                          <path d="M224.89 73.51 A206 206 0 0 1 244.88 69.02 L246.41 77.88 A197 197 0 0 0 227.3 82.18Z" class="metal-2" />
+                          <path d="M246.67 68.71 A206 206 0 0 1 267.03 66.41 L267.59 75.39 A197 197 0 0 0 248.13 77.6Z" class="metal-1" />
+                          <path d="M268.85 66.3 A206 206 0 0 1 289.33 66.21 L288.92 75.2 A197 197 0 0 0 269.33 75.29Z" class="metal-2" />
+                          <path d="M291.15 66.3 A206 206 0 0 1 311.53 68.43 L310.15 77.32 A197 197 0 0 0 290.67 75.29Z" class="metal-2" />
+                          <path d="M313.33 68.71 A206 206 0 0 1 333.35 73.03 L330.76 82.69 A196 196 0 0 0 311.71 78.58Z" class="metal-1" />
+                          <path d="M335.11 73.51 A206 206 0 0 1 354.55 79.96 L351.3 88.35 A197 197 0 0 0 332.7 82.18Z" class="metal-2" />
+                          <path d="M356.25 80.63 A206 206 0 0 1 374.88 89.15 L370.73 97.14 A197 197 0 0 0 352.92 88.99Z" class="metal-3" />
+                          <path d="M376.49 90.0 A206 206 0 0 1 394.09 100.48 L389.11 107.97 A197 197 0 0 0 372.28 97.95Z" class="metal-1" />
+                          <path d="M395.6 101.5 A206 206 0 0 1 411.97 113.82 L406.2 120.73 A197 197 0 0 0 390.55 108.95Z" class="metal-2" />
+                          <path d="M413.36 114.99 A206 206 0 0 1 428.3 129.02 L421.1 135.96 A196 196 0 0 0 406.89 122.62Z" class="metal-1" />
+                          <path d="M429.56 130.33 A206 206 0 0 1 442.89 145.89 L435.77 151.4 A197 197 0 0 0 423.02 136.52Z" class="metal-2" />
+                          <path d="M444.0 147.33 A206 206 0 0 1 455.57 164.24 L447.9 168.95 A197 197 0 0 0 436.83 152.78Z" class="metal-1" />
+                          <path d="M456.51 165.8 A206 206 0 0 1 466.19 183.85 L458.05 187.7 A197 197 0 0 0 448.8 170.44Z" class="metal-3" />
+                          <path d="M466.96 185.5 A206 206 0 0 1 474.63 204.5 L466.12 207.45 A197 197 0 0 0 458.79 189.28Z" class="metal-2" />
+                          <path d="M475.22 206.22 A206 206 0 0 1 480.78 225.94 L471.04 228.17 A196 196 0 0 0 465.74 209.42Z" class="metal-3" />
+                          <path d="M481.18 227.72 A206 206 0 0 1 484.59 247.92 L475.65 248.97 A197 197 0 0 0 472.39 229.65Z" class="metal-2" />
+                          <path d="M484.79 249.73 A206 206 0 0 1 485.99 270.18 L476.99 270.26 A197 197 0 0 0 475.85 250.7Z" class="metal-1" />
+                          </g>
+<g class="keep-motion rotor rotor-inner"><path class="index-arc" d="M193.40 405.35 A159 159 0 0 1 129.66 323.77"/>
+<path d="M459.0 272.0 A179 179 0 0 1 458.02 290.71 L449.07 289.77 A170 170 0 0 0 450.0 272.0Z" class="tile-blue" />
+                          <path d="M439.49 353.26 A179 179 0 0 1 433.43 364.19 L425.72 359.56 A170 170 0 0 0 431.47 349.18Z" class="tile-blue" />
+                          <path d="M424.81 377.21 A179 179 0 0 1 409.84 395.22 L403.31 389.02 A170 170 0 0 0 417.53 371.92Z" class="tile-blue" />
+                          <path d="M406.57 398.57 A179 179 0 0 1 397.43 407.09 L391.53 400.3 A170 170 0 0 0 400.21 392.21Z" class="tile-blue" />
+                          <path d="M385.21 416.81 A179 179 0 0 1 369.5 427.02 L365.0 419.22 A170 170 0 0 0 379.92 409.53Z" class="tile-blue" />
+                          <path d="M361.26 431.49 A179 179 0 0 1 339.75 440.73 L336.75 432.25 A170 170 0 0 0 357.18 423.47Z" class="tile-blue" />
+                          <path d="M335.31 442.24 A179 179 0 0 1 323.3 445.68 L321.13 436.95 A170 170 0 0 0 332.53 433.68Z" class="tile-blue" />
+                          <path d="M308.0 448.8 A179 179 0 0 1 284.69 450.94 L284.45 441.94 A170 170 0 0 0 306.59 439.91Z" class="tile-blue" />
+                          <path d="M280.0 451.0 A179 179 0 0 1 256.64 449.47 L257.81 440.55 A170 170 0 0 0 280.0 442.0Z" class="tile-blue" />
+                          <path d="M252.0 448.8 A179 179 0 0 1 233.67 444.9 L236.0 436.21 A170 170 0 0 0 253.41 439.91Z" class="tile-blue" />
+                          <path d="M224.69 442.24 A179 179 0 0 1 207.19 435.52 L210.85 427.3 A170 170 0 0 0 227.47 433.68Z" class="tile-blue" />
+                          <path d="M135.19 377.21 A179 179 0 0 1 128.2 366.86 L135.83 362.09 A170 170 0 0 0 142.47 371.92Z" class="tile-blue" />
+                          <path d="M120.51 353.26 A179 179 0 0 1 111.27 331.75 L119.75 328.75 A170 170 0 0 0 128.53 349.18Z" class="tile-blue" />
+                          <path d="M109.76 327.31 A179 179 0 0 1 104.0 304.62 L112.85 302.98 A170 170 0 0 0 118.32 324.53Z" class="tile-blue" />
+                          <path d="M101.0 272.0 A179 179 0 0 1 101.98 253.29 L110.93 254.23 A170 170 0 0 0 110.0 272.0Z" class="tile-blue" />
+                          <path d="M103.2 244.0 A179 179 0 0 1 105.59 231.73 L114.36 233.76 A170 170 0 0 0 112.09 245.41Z" class="tile-blue" />
+                          <path d="M109.76 216.69 A179 179 0 0 1 116.48 199.19 L124.7 202.85 A170 170 0 0 0 118.32 219.47Z" class="tile-blue" />
+                          <path d="M120.51 190.74 A179 179 0 0 1 132.48 170.61 L139.9 175.71 A170 170 0 0 0 128.53 194.82Z" class="tile-blue" />
+                          <path d="M174.79 127.19 A179 179 0 0 1 185.14 120.2 L189.91 127.83 A170 170 0 0 0 180.08 134.47Z" class="tile-blue" />
+                          <path d="M198.74 112.51 A179 179 0 0 1 210.06 107.23 L213.58 115.51 A170 170 0 0 0 202.82 120.53Z" class="tile-blue" />
+                          <path d="M224.69 101.76 A179 179 0 0 1 242.78 96.91 L244.66 105.71 A170 170 0 0 0 227.47 110.32Z" class="tile-blue" />
+                          <path d="M308.0 95.2 A179 179 0 0 1 326.33 99.1 L324.0 107.79 A170 170 0 0 0 306.59 104.09Z" class="tile-blue" />
+                          <path d="M335.31 101.76 A179 179 0 0 1 357.06 110.44 L353.19 118.56 A170 170 0 0 0 332.53 110.32Z" class="tile-blue" />
+                          <path d="M361.26 112.51 A179 179 0 0 1 377.49 121.88 L372.59 129.43 A170 170 0 0 0 357.18 120.53Z" class="tile-blue" />
+                          <path d="M385.21 127.19 A179 179 0 0 1 403.22 142.16 L397.02 148.69 A170 170 0 0 0 379.92 134.47Z" class="tile-blue" />
+                          <path d="M406.57 145.43 A179 179 0 0 1 419.11 159.35 L412.11 165.02 A170 170 0 0 0 400.21 151.79Z" class="tile-blue" />
+                          <path d="M439.49 190.74 A179 179 0 0 1 447.11 207.85 L438.71 211.08 A170 170 0 0 0 431.47 194.82Z" class="tile-blue" />
+                          <path d="M456.8 244.0 A179 179 0 0 1 458.94 267.31 L449.94 267.55 A170 170 0 0 0 447.91 245.41Z" class="tile-blue" />
+                          <path d="M417.0 272.0 A137 137 0 0 1 412.93 305.14 L403.23 302.72 A127 127 0 0 0 407.0 272.0Z" class="metal-1" />
+                          <path d="M412.33 307.46 A137 137 0 0 1 399.82 338.42 L391.08 333.57 A127 127 0 0 0 402.67 304.87Z" class="metal-1" />
+                          <path d="M398.65 340.5 A137 137 0 0 1 378.55 367.17 L371.36 360.22 A127 127 0 0 0 389.99 335.5Z" class="metal-1" />
+                          <path d="M376.87 368.87 A137 137 0 0 1 350.56 389.43 L345.41 380.86 A127 127 0 0 0 369.8 361.8Z" class="metal-1" />
+                          <path d="M348.5 390.65 A137 137 0 0 1 317.76 403.69 L315.01 394.08 A127 127 0 0 0 343.5 381.99Z" class="metal-1" />
+                          <path d="M315.46 404.33 A137 137 0 0 1 282.39 408.98 L282.22 398.98 A127 127 0 0 0 312.87 394.67Z" class="metal-1" />
+                          <path d="M280.0 409.0 A137 137 0 0 1 246.86 404.93 L249.28 395.23 A127 127 0 0 0 280.0 399.0Z" class="metal-1" />
+                          <path d="M244.54 404.33 A137 137 0 0 1 213.58 391.82 L218.43 383.08 A127 127 0 0 0 247.13 394.67Z" class="metal-1" />
+                          <path d="M211.5 390.65 A137 137 0 0 1 184.83 370.55 L191.78 363.36 A127 127 0 0 0 216.5 381.99Z" class="metal-1" />
+                          <path d="M183.13 368.87 A137 137 0 0 1 162.57 342.56 L171.14 337.41 A127 127 0 0 0 190.2 361.8Z" class="metal-1" />
+                          <path d="M161.35 340.5 A137 137 0 0 1 148.31 309.76 L157.92 307.01 A127 127 0 0 0 170.01 335.5Z" class="metal-1" />
+                          <path d="M147.67 307.46 A137 137 0 0 1 143.02 274.39 L153.02 274.22 A127 127 0 0 0 157.33 304.87Z" class="metal-1" />
+                          <path d="M143.0 272.0 A137 137 0 0 1 147.07 238.86 L156.77 241.28 A127 127 0 0 0 153.0 272.0Z" class="metal-1" />
+                          <path d="M147.67 236.54 A137 137 0 0 1 160.18 205.58 L168.92 210.43 A127 127 0 0 0 157.33 239.13Z" class="metal-1" />
+                          <path d="M161.35 203.5 A137 137 0 0 1 181.45 176.83 L188.64 183.78 A127 127 0 0 0 170.01 208.5Z" class="metal-1" />
+                          <path d="M183.13 175.13 A137 137 0 0 1 209.44 154.57 L214.59 163.14 A127 127 0 0 0 190.2 182.2Z" class="metal-1" />
+                          <path d="M211.5 153.35 A137 137 0 0 1 242.24 140.31 L244.99 149.92 A127 127 0 0 0 216.5 162.01Z" class="metal-1" />
+                          <path d="M244.54 139.67 A137 137 0 0 1 277.61 135.02 L277.78 145.02 A127 127 0 0 0 247.13 149.33Z" class="metal-1" />
+                          <path d="M280.0 135.0 A137 137 0 0 1 313.14 139.07 L310.72 148.77 A127 127 0 0 0 280.0 145.0Z" class="metal-1" />
+                          <path d="M315.46 139.67 A137 137 0 0 1 346.42 152.18 L341.57 160.92 A127 127 0 0 0 312.87 149.33Z" class="metal-1" />
+                          <path d="M348.5 153.35 A137 137 0 0 1 375.17 173.45 L368.22 180.64 A127 127 0 0 0 343.5 162.01Z" class="metal-1" />
+                          <path d="M376.87 175.13 A137 137 0 0 1 397.43 201.44 L388.86 206.59 A127 127 0 0 0 369.8 182.2Z" class="metal-1" />
+                          <path d="M398.65 203.5 A137 137 0 0 1 411.69 234.24 L402.08 236.99 A127 127 0 0 0 389.99 208.5Z" class="metal-1" />
+                          <path d="M412.33 236.54 A137 137 0 0 1 416.98 269.61 L406.98 269.78 A127 127 0 0 0 402.67 239.13Z" class="metal-1" />
+                          </g>
+<g class="keep-motion rotor rotor-sector"><path class="counterweight" d="M106.42 422.89 A230 230 0 0 1 68.28 361.87"/>
+<path d="M345.05 45.14 A236 236 0 0 1 374.1 55.57 L364.53 77.58 A212 212 0 0 0 338.44 68.21Z" class="rim" />
+                          <path d="M381.26 64.38 A231 231 0 0 1 407.5 79.37 L397.01 95.22 A212 212 0 0 0 372.93 81.46Z" class="rim" />
+                          <path d="M381.29 68.85 A227 227 0 0 1 403.63 81.62 L396.01 93.36 A213 213 0 0 0 375.04 81.38Z" class="coral-tile" />
+                          <path d="M418.72 81.07 A236 236 0 0 1 442.45 100.81 L425.93 118.22 A212 212 0 0 0 404.61 100.49Z" class="rim" />
+                          <path d="M415.02 89.52 A227 227 0 0 1 434.81 105.98 L425.27 116.22 A213 213 0 0 0 406.7 100.78Z" class="coral-tile" />
+                          <path d="M446.17 111.53 A231 231 0 0 1 465.69 134.6 L450.42 145.9 A212 212 0 0 0 432.5 124.73Z" class="rim" />
+                          <path d="M444.66 115.74 A227 227 0 0 1 461.29 135.39 L450.11 143.81 A213 213 0 0 0 434.5 125.38Z" class="coral-tile" />
+                          <path d="M475.65 140.03 A236 236 0 0 1 491.2 166.7 L469.73 177.41 A212 212 0 0 0 455.76 153.45Z" class="rim" />
+                          <path d="M491.03 178.04 A231 231 0 0 1 501.49 206.39 L483.27 211.79 A212 212 0 0 0 473.67 185.77Z" class="rim" />
+                          <path d="M508.99 214.91 A236 236 0 0 1 514.48 245.28 L490.64 248.0 A212 212 0 0 0 485.7 220.71Z" class="rim" />
+                          <path d="M500.73 219.01 A227 227 0 0 1 505.31 244.34 L491.41 246.04 A213 213 0 0 0 487.11 222.28Z" class="coral-tile" />
+                          <path d="M510.44 255.89 A231 231 0 0 1 510.57 286.1 L491.6 284.94 A212 212 0 0 0 491.48 257.21Z" class="rim" />
+                          <path d="M506.58 258.14 A227 227 0 0 1 506.69 283.88 L492.71 283.15 A213 213 0 0 0 492.6 259.0Z" class="coral-tile" />
+                          <path d="M514.71 296.67 A236 236 0 0 1 509.48 327.09 L486.14 321.49 A212 212 0 0 0 490.84 294.16Z" class="rim" />
+                          <path d="M505.54 297.7 A227 227 0 0 1 501.18 323.06 L487.54 319.91 A213 213 0 0 0 491.63 296.11Z" class="coral-tile" />
+                          <path d="M502.05 335.67 A231 231 0 0 1 491.84 364.11 L474.42 356.53 A212 212 0 0 0 483.79 330.44Z" class="rim" />
+                          <path d="M492.12 375.46 A236 236 0 0 1 476.8 402.26 L456.78 389.01 A212 212 0 0 0 470.54 364.93Z" class="rim" />
+                          <path d="M466.88 407.78 A231 231 0 0 1 447.56 431.01 L433.78 417.93 A212 212 0 0 0 451.51 396.61Z" class="rim" />
+                          </g>
+<path d="M381.04 384.21 A151 151 0 1 1 413.33 342.89" class="gold-wire" />
+                          <g class="keep-motion rotor rotor-core">
+<path d="M280 272 C313.06 272.0 355.39 281.26 350.11 277.54" class="packet-hot" />
+                          <circle cx="350.11" cy="277.54" r="2.4" class="packet-hot point"/>
+                          <path d="M280 272 C320.2 275.52 370.7 291.28 364.62 286.52" class="packet-faint" />
+                          <path d="M280 272 C308.86 277.09 344.39 291.69 335.64 300.13" class="packet-faint" />
+                          <path d="M280 272 C307.1 279.26 339.78 296.15 332.09 301.15" class="packet-faint" />
+                          <circle cx="332.09" cy="301.15" r="1.45" class="packet-faint point"/>
+                          <path d="M280 272 C311.83 283.59 349.36 307.34 340.93 310.51" class="packet-faint" />
+                          <path d="M280 272 C311.15 286.52 346.97 313.85 345.39 239.27" class="packet-hot" />
+                          <path d="M280 272 C301.41 284.36 325.36 306.18 299.32 320.92" class="packet-faint" />
+                          <circle cx="299.32" cy="320.92" r="1.45" class="packet-faint point"/>
+                          <path d="M280 272 C306.34 290.44 334.9 321.43 332.38 315.99" class="packet-cool" />
+                          <path d="M280 272 C306.45 294.19 334.11 330.02 346.67 241.15" class="packet-faint" />
+                          <path d="M280 272 C316.72 308.72 353.46 366.03 330.49 370.27" class="packet-faint" />
+                          <circle cx="330.49" cy="370.27" r="1.45" class="packet-faint point"/>
+                          <path d="M280 272 C297.15 292.44 313.39 323.42 336.68 275.15" class="packet-hot" />
+                          <path d="M280 272 C310.62 315.73 337.59 380.3 301.75 383.47" class="packet-faint" />
+                          <path d="M280 272 C310.04 324.02 333.94 399.06 354.72 375.7" class="packet-faint" />
+                          <circle cx="354.72" cy="375.7" r="1.45" class="packet-faint point"/>
+                          <path d="M280 272 C304.25 324.0 320.74 397.4 392.01 320.56" class="packet-faint" />
+                          <path d="M280 272 C299.49 325.54 309.45 399.57 371.73 351.25" class="packet-cool" />
+                          <path d="M280 272 C287.81 301.13 289.64 340.62 274.39 335.92" class="packet-hot" />
+                          <circle cx="274.39" cy="335.92" r="2.4" class="packet-hot point"/>
+                          <path d="M280 272 C285.49 303.14 283.8 344.55 287.3 338.87" class="packet-faint" />
+                          <path d="M280 272 C285.2 331.47 275.21 409.09 382.27 347.31" class="packet-faint" />
+                          <path d="M280 272 C280.0 308.76 269.71 355.83 226.35 328.91" class="packet-faint" />
+                          <circle cx="226.35" cy="328.91" r="1.45" class="packet-faint point"/>
+                          <path d="M280 272 C277.87 296.34 268.33 326.91 301.17 319.48" class="packet-faint" />
+                          <path d="M280 272 C272.65 313.67 251.58 364.97 352.14 325.84" class="packet-hot" />
+                          <path d="M280 272 C273.47 296.37 258.28 325.75 238.71 306.3" class="packet-cool" />
+                          <circle cx="238.71" cy="306.3" r="1.45" class="packet-cool point"/>
+                          <path d="M280 272 C270.91 296.97 252.28 326.4 244.02 315.61" class="packet-faint" />
+                          <path d="M280 272 C261.97 310.67 228.04 355.15 273.6 362.56" class="packet-faint" />
+                          <path d="M280 272 C268.25 292.36 247.49 315.14 278.95 322.0" class="packet-faint" />
+                          <circle cx="278.95" cy="322.0" r="1.45" class="packet-faint point"/>
+                          <path d="M280 272 C266.01 291.98 242.49 313.66 228.17 274.83" class="packet-hot" />
+                          <path d="M280 272 C259.5 296.43 226.41 321.98 229.47 317.28" class="packet-faint" />
+                          <path d="M280 272 C241.88 310.12 182.37 348.28 167.71 248.56" class="packet-faint" />
+                          <circle cx="167.71" cy="248.56" r="1.45" class="packet-faint point"/>
+                          <path d="M280 272 C248.59 298.36 200.98 323.32 195.86 295.09" class="packet-cool" />
+                          <path d="M280 272 C232.66 305.15 162.74 334.35 283.94 394.91" class="packet-faint" />
+                          <path d="M280 272 C239.96 295.12 182.19 313.52 222.88 352.1" class="packet-hot" />
+                          <circle cx="222.88" cy="352.1" r="2.4" class="packet-hot point"/>
+                          <path d="M280 272 C227.96 296.27 154.51 312.77 196.11 360.82" class="packet-faint" />
+                          <path d="M280 272 C230.48 290.03 162.0 299.24 206.49 356.68" class="packet-faint" />
+                          <path d="M280 272 C253.1 279.21 216.62 280.91 239.6 315.36" class="packet-faint" />
+                          <circle cx="239.6" cy="315.36" r="1.45" class="packet-faint point"/>
+                          <path d="M280 272 C254.72 276.46 221.1 275.09 245.17 314.06" class="packet-faint" />
+                          <path d="M280 272 C227.21 276.62 158.3 267.75 174.26 232.88" class="packet-hot" />
+                          <path d="M280 272 C247.44 272.0 205.74 262.88 211.85 284.41" class="packet-faint" />
+                          <circle cx="211.85" cy="284.41" r="1.45" class="packet-faint point"/>
+                          <path d="M280 272 C224.94 267.18 155.77 245.59 162.4 272.13" class="packet-faint" />
+                          <path d="M280 272 C228.27 262.88 164.57 236.71 193.79 200.87" class="packet-faint" />
+                          <path d="M280 272 C222.51 256.6 153.19 220.77 155.03 251.54" class="packet-faint" />
+                          <circle cx="155.03" cy="251.54" r="1.45" class="packet-faint point"/>
+                          <path d="M280 272 C230.24 253.89 171.58 216.76 194.25 198.92" class="packet-hot" />
+                          <path d="M280 272 C256.32 260.96 229.09 240.19 245.43 228.48" class="packet-faint" />
+                          <path d="M280 272 C234.61 245.79 183.81 199.51 227.34 173.69" class="packet-cool" />
+                          <circle cx="227.34" cy="173.69" r="1.45" class="packet-cool point"/>
+                          <path d="M280 272 C235.91 241.13 188.08 189.24 199.08 190.97" class="packet-faint" />
+                          <path d="M280 272 C246.52 243.9 211.5 198.55 207.11 214.25" class="packet-faint" />
+                          <path d="M280 272 C249.6 241.6 219.17 194.15 189.2 260.88" class="packet-hot" />
+                          <circle cx="189.2" cy="260.88" r="2.4" class="packet-hot point"/>
+                          <path d="M280 272 C244.25 229.4 210.4 164.83 180.12 208.57" class="packet-faint" />
+                          <path d="M280 272 C262.13 246.48 246.39 208.78 218.36 247.6" class="packet-faint" />
+                          <path d="M280 272 C267.78 250.83 258.06 220.3 242.71 235.75" class="packet-faint" />
+                          <circle cx="242.71" cy="235.75" r="1.45" class="packet-faint point"/>
+                          <path d="M280 272 C255.56 219.6 238.94 145.64 358.67 177.43" class="packet-cool" />
+                          <path d="M280 272 C265.65 232.57 258.31 178.05 341.81 207.58" class="packet-hot" />
+                          <path d="M280 272 C268.46 228.95 265.75 170.58 188.05 248.82" class="packet-faint" />
+                          <circle cx="188.05" cy="248.82" r="1.45" class="packet-faint point"/>
+                          <path d="M280 272 C271.17 221.9 273.88 155.26 347.08 187.05" class="packet-faint" />
+                          <path d="M280 272 C275.02 215.04 284.59 140.7 362.58 182.67" class="packet-faint" />
+                          <path d="M280 272 C280.0 248.39 286.61 218.16 296.21 224.46" class="packet-faint" />
+                          <circle cx="296.21" cy="224.46" r="1.45" class="packet-faint point"/>
+                          <path d="M280 272 C282.27 246.03 292.45 213.41 269.24 217.6" class="packet-hot" />
+                          <path d="M280 272 C288.69 222.71 313.62 162.02 248.72 170.21" class="packet-cool" />
+                          <path d="M280 272 C287.2 245.12 303.96 212.7 300.82 216.56" class="packet-faint" />
+                          <circle cx="300.82" cy="216.56" r="1.45" class="packet-faint point"/>
+                          <path d="M280 272 C299.26 219.1 338.73 156.73 382.43 209.9" class="packet-faint" />
+                          <path d="M280 272 C296.22 237.21 326.74 197.2 255.48 194.1" class="packet-faint" />
+                          <path d="M280 272 C308.98 221.81 360.14 165.65 402.62 259.1" class="packet-hot" />
+                          <circle cx="402.62" cy="259.1" r="2.4" class="packet-hot point"/>
+                          <path d="M280 272 C306.66 233.93 351.46 192.64 378.85 274.41" class="packet-faint" />
+                          <path d="M280 272 C300.83 247.18 334.46 221.21 341.78 241.39" class="packet-faint" />
+                          <path d="M280 272 C308.27 243.73 352.4 215.43 362.81 291.51" class="packet-cool" />
+                          <circle cx="362.81" cy="291.51" r="1.45" class="packet-cool point"/>
+                          <path d="M280 272 C299.4 255.72 328.8 240.31 301.44 222.57" class="packet-faint" />
+                          <path d="M280 272 C304.32 254.97 340.23 239.98 331.17 234.98" class="packet-hot" />
+                          <path d="M280 272 C316.04 251.19 368.02 234.64 300.34 185.83" class="packet-faint" />
+                          <circle cx="300.34" cy="185.83" r="1.45" class="packet-faint point"/>
+                          <path d="M280 272 C319.31 253.67 374.79 241.2 349.58 332.63" class="packet-faint" />
+                          <path d="M280 272 C304.97 262.91 339.49 258.27 318.67 313.24" class="packet-faint" />
+                          <path d="M280 272 C324.53 260.07 384.9 257.26 363.96 322.72" class="packet-faint" />
+                          <circle cx="363.96" cy="322.72" r="1.45" class="packet-faint point"/>
+                          <path d="M280 272 C328.56 263.44 393.14 266.07 315.74 173.37" class="packet-hot" />
+                          <path d="M280 272 C308.88 269.47 346.58 274.33 340.68 260.89" class="packet-faint" />
+                          </g>
+<g class="signal-port port-sales">
+      <path class="port-wire" d="M280 272 Q322.75 200.86 389.88 36.36"/>
+      <path class="route-flash" pathLength="1" d="M280 272 Q322.75 200.86 389.88 36.36"/>
+      <path class="port-leader" d="M389.88 36.36 L419 25 H578"/>
+      <circle class="port-eye" cx="389.88" cy="36.36" r="5"/>
+      <circle class="port-center" cx="389.88" cy="36.36" r="1.8"/>
+      <g class="port-label"><text class="port-type" x="578" y="18" text-anchor="end">Sales</text>
+      <rect class="port-hit" x="492" y="0" width="101" height="60" rx="2"/></g>
+    </g>
+<g class="signal-port port-support">
+      <path class="port-wire" d="M280 272 Q392 313 491.48 211.36"/>
+      <path class="route-flash" pathLength="1" d="M280 272 Q392 313 491.48 211.36"/>
+      <path class="port-leader" d="M491.48 211.36 L519 195 H578"/>
+      <circle class="port-eye" cx="491.48" cy="211.36" r="5"/>
+      <circle class="port-center" cx="491.48" cy="211.36" r="1.8"/>
+      <g class="port-label"><text class="port-type" x="578" y="187" text-anchor="end">Support</text>
+      <rect class="port-hit" x="492" y="153" width="101" height="60" rx="2"/></g>
+    </g>
+<g class="signal-port port-dispatch">
+      <path class="port-wire" d="M280 272 Q308.39 349.99 352.77 421.2"/>
+      <path class="route-flash" pathLength="1" d="M280 272 Q308.39 349.99 352.77 421.2"/>
+      <path class="port-leader" d="M352.77 421.2 L396 456 H578"/>
+      <circle class="port-eye" cx="352.77" cy="421.2" r="5"/>
+      <circle class="port-center" cx="352.77" cy="421.2" r="1.8"/>
+      <g class="port-label"><text class="port-type" x="578" y="448" text-anchor="end">Dispatch</text>
+      <rect class="port-hit" x="492" y="415" width="101" height="60" rx="2"/></g>
+    </g>
+<circle cx="280" cy="272" r="4" class="wire-gold"/>
+                        </svg>
+                        <figcaption class="instrument-caption"><span class="instrument-name"><svg viewBox="0 0 18 18" aria-hidden="true"><circle cx="9" cy="9" r="5"/><path d="M9 0v5m0 8v5M0 9h5m8 0h5"/></svg>Routing instrument</span><button class="rotor-control" type="button" hidden><svg viewBox="0 0 16 16" aria-hidden="true"><path class="pause-symbol" d="M5 3v10m6-10v10"/><path class="play-symbol" d="m5 2 8 6-8 6z"/></svg><span>Pause rotation</span></button></figcaption>
+                        </figure>
+      <div class="receiver">
+        <div class="receiver-head"><span>Example handoff</span><fieldset class="channel-picker" hidden><legend class="visually-hidden">Select a workflow channel</legend>
+          <label><input type="radio" name="channel" value="sales"><span>Sales</span></label>
+          <label><input type="radio" name="channel" value="support"><span>Support</span></label>
+          <label><input type="radio" name="channel" value="dispatch" checked><span>Dispatch</span></label>
+        </fieldset></div>
+        <div class="signal-record" aria-live="polite" aria-atomic="true">
+          <svg class="record-glyph" viewBox="0 0 64 48" fill="none" aria-hidden="true"><path class="record-grid" d="M0 9h64M0 25h64M0 41h64M8 0v48m16-48v48m16-48v48m16-48v48"/><path class="record-stroke" d="M2 36h12l9-11h10l10-13h18"/><circle class="record-dot" cx="60" cy="12" r="2.5"/></svg>
+          <div><strong class="record-source">Service request</strong><p class="record-result">Agent matches crew skills. Dispatcher confirms the time.</p></div>
+        </div>
+      </div>
+                      </section>
+                      <section class="signal-services wide" id="workflows">
+                        <div class="section-title">
+                          <h2>Agent workflows</h2>
+                          <span class="title-rule">
+                          </span>
+                        </div>
+                        <div class="service-sectors">
+                          <article>
+                            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                              <path d="M3 17c6 0 7-10 17-10m-5-3 5 3-4 5M4 21h5m2 0h5"/>
+                            </svg>
+                            <h3>Outbound sales</h3>
+                            <p>Research accounts and draft outreach for review.</p>
+                          </article>
+                          <article>
+                            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                              <path d="M3 5h13v10H8l-4 4v-4H3zM17 9h4v11h-7l-3-3"/>
+                            </svg>
+                            <h3>Inbound support</h3>
+                            <p>Triage requests and route each case with its history attached.</p>
+                          </article>
+                          <article>
+                            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                              <path d="M3 6h18v15H3zM7 3v6m10-6v6M3 11h18M7 16l3 2 6-4"/>
+                            </svg>
+                            <h3>Dispatch & scheduling</h3>
+                            <p>Match jobs to crews and propose appointment times for confirmation.</p>
+                          </article>
+                        </div>
+                      </section>
+                      <section class="signal-approach wide" id="approach">
+                        <div>
+                          <h2>Inside a custom agent.</h2>
+                          <p class="intro-copy">You choose what the agent can do.</p>
+                        </div>
+                        <dl class="approach-list">
+                          <div>
+                            <dt>Inputs</dt>
+                            <dd>Inbox, lead list or queue.</dd>
+                          </div>
+                          <div>
+                            <dt>Actions</dt>
+                            <dd>Reply, route or reserve a slot.</dd>
+                          </div>
+                          <div>
+                            <dt>Human review</dt>
+                            <dd>A person approves exceptions.</dd>
+                          </div>
+                        </dl>
+                      </section>
+                      <section class="brief wide" id="brief" aria-labelledby="brief-title">
+                        <div>
+                          <h2 id="brief-title">Which handoff costs you time?</h2>
+                          <p>Describe what starts the work and who takes it next.</p>
+                        </div>
+                        <form class="brief-form">
+                          <label class="brief-service-label" for="brief-service">Workflow focus</label>
+      <select id="brief-service" name="service">
+        <option value="other">A different workflow</option>
+        <option value="sales">Outbound sales</option>
+        <option value="support">Inbound support</option>
+        <option value="dispatch">Dispatch and scheduling</option>
+      </select>
+      <label for="workflow-note">Your workflow</label>
+                          <textarea id="workflow-note" name="workflow" rows="3" required maxlength="2400" placeholder="When a service request arrives, our dispatcher…"></textarea>
+                          <button class="button save-brief" type="submit">Download brief (.txt)</button>
+                          <noscript>
+                            <p>Copy your notes to save a project brief.</p>
+                          </noscript>
+                          <p class="form-status" role="status"></p>
+                        </form>
+                      </section>
+                    </main>
+                    <footer>
+                      <div class="wide footer-line">
+                        <a class="brand" href="#top" aria-label="NeuralForce home">
+                          <svg class="mark" viewBox="0 0 40 30" aria-hidden="true">
+                            <path d="M2 24 11 5h5l9 14 7-14h5L26 28h-4L12 13 6 26H2z" fill="currentColor"/>
+                            <path d="m15 3 4-1 5 8-2 5z" fill="currentColor"/>
+                          </svg>
+                          <span>NeuralForce</span>
+                        </a>
+                        <a href="#top">Back to top</a>
+                        <a class="review-link" href="../index.html">Compare concepts</a>
+                      </div>
+                    </footer>
+                  </div>
+                </div>
+              </body>
+            </html>

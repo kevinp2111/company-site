@@ -1,0 +1,100 @@
+.signal {
+  --channel-ink:var(--color-accent);
+  --instrument-floor:#0c1d29;
+  --instrument-highlight:#8bb9d1;
+}
+.signal-hero {
+  grid-template-columns:minmax(0,.92fr) minmax(0,1.18fr);
+  grid-template-areas:"intro instrument" "receiver instrument";
+  grid-template-rows:auto auto;
+  column-gap:0;
+  row-gap:clamp(24px,3vw,46px);
+  padding-block:clamp(42px,4vw,68px);
+}
+.signal-intro {grid-area:intro;align-self:end}
+.signal-intro p {margin-block:20px 26px;max-width:35ch}
+.signal-project {display:inline-block;margin-inline-start:16px;text-decoration:underline;text-underline-offset:5px;font-size:.94rem}
+.signal-figure {grid-area:instrument;align-self:center}
+.signal-hero[data-channel="sales"] {--channel-ink:var(--cyan)}
+.signal-hero[data-channel="support"] {--channel-ink:var(--coral)}
+.signal-hero[data-channel="dispatch"] {--channel-ink:var(--color-accent)}
+.orbital-map {display:block}
+.orbital-map .rotor {transform-box:view-box;transform-origin:280px 272px}
+.calibration {fill:none;stroke:var(--fine);stroke-width:1;opacity:.8}
+.index-arc,.counterweight {fill:none;stroke:var(--instrument-highlight);stroke-width:3}
+.counterweight {stroke:var(--tile-light);stroke-width:5}
+.port-sales {--port-color:var(--cyan)}
+.port-support {--port-color:var(--coral)}
+.port-dispatch {--port-color:var(--color-accent)}
+.port-wire,.port-leader,.route-flash {fill:none}
+.port-wire {stroke:var(--port-color);stroke-width:1.1;opacity:.42}
+.port-leader {stroke:var(--fine);stroke-width:.9}
+.port-eye {fill:var(--color-paper);stroke:var(--port-color);stroke-width:1.5}
+.port-center {fill:var(--port-color)}
+.port-type {fill:var(--color-ink-2);font:600 16px var(--font-body);paint-order:stroke;stroke:var(--color-paper);stroke-width:4}
+.route-flash {stroke:var(--color-ink);stroke-width:2.5;stroke-linecap:round;stroke-dasharray:.08 .92;opacity:0}
+.signal-hero[data-channel="sales"] .port-sales,
+.signal-hero[data-channel="support"] .port-support,
+.signal-hero[data-channel="dispatch"] .port-dispatch {
+  .port-type {fill:var(--port-color)}
+  .port-wire {opacity:1;stroke-width:2.15}
+  .port-leader {stroke:var(--port-color)}
+  .port-eye {stroke-width:2}
+}
+.signal-figure .instrument-caption {display:flex;align-items:center;justify-content:space-between;gap:12px;max-width:78%;margin:0 auto;border-top:1px solid var(--color-rule);min-height:44px}
+.instrument-name,.rotor-control {display:inline-flex;align-items:center;gap:7px;font-size:.875rem}
+.instrument-name svg {width:16px;height:16px;stroke:var(--fine);fill:none}
+.rotor-control {min-height:44px;background:transparent;color:var(--color-ink-2);border:0;padding:0 4px;cursor:pointer}
+.rotor-control:hover {color:var(--color-accent)}
+.rotor-control svg {width:13px;height:13px;fill:none;stroke:currentColor;stroke-width:2}
+.rotor-control .play-symbol {display:none;fill:currentColor;stroke:none}
+.rotor-control[data-state="paused"] .pause-symbol {display:none}
+.rotor-control[data-state="paused"] .play-symbol {display:inline}
+.receiver {grid-area:receiver;align-self:start;width:min(100%,390px);border-block:1px solid var(--color-rule);background:var(--instrument-floor)}
+.receiver-head {display:flex;align-items:center;justify-content:space-between;gap:10px;padding:0 12px;min-height:44px;border-bottom:1px solid var(--color-subrule);font-size:.9rem}
+.receiver-head>span {color:var(--color-ink-2)}
+.channel-picker {display:flex;gap:0}
+.channel-picker label {position:relative;cursor:pointer}
+.channel-picker input {position:absolute;width:1px;height:1px;opacity:0}
+.channel-picker span {display:grid;place-items:center;min-height:44px;padding:0 8px;border-bottom:2px solid transparent;color:var(--color-muted)}
+.channel-picker :checked+span {color:var(--channel-ink);border-color:var(--channel-ink)}
+.channel-picker :focus-visible+span {outline:2px solid var(--color-focus);outline-offset:-3px}
+.channel-picker label:hover span {color:var(--color-ink)}
+.signal-record {display:grid;grid-template-columns:52px 1fr;align-items:center;gap:16px;min-height:83px;padding:12px 16px}
+.record-glyph {width:100%;height:auto}
+.record-grid {stroke:var(--color-rule);stroke-width:.6}
+.record-stroke {stroke:var(--channel-ink);stroke-width:2}
+.record-dot {fill:var(--channel-ink)}
+.record-source {font-size:1rem}
+.record-result {font-size:.94rem;line-height:1.36;color:var(--color-ink-2);margin-top:2px}
+@keyframes turn-instrument {to{transform:rotate(360deg)}}
+@keyframes trace-port {0%{stroke-dashoffset:.08;opacity:0}16%{opacity:1}74%{opacity:1}100%{stroke-dashoffset:-.92;opacity:0}}
+.signal-hero[data-motion] .rotor {animation:turn-instrument var(--period) linear infinite;animation-play-state:paused}
+.rotor-outer {--period:64s}.rotor-inner {--period:38s}.rotor-sector {--period:46s}.rotor-core {--period:80s}
+.signal-hero[data-motion] :is(.rotor-inner,.rotor-core) {animation-direction:reverse}
+.signal-hero[data-motion="running"] .rotor {animation-play-state:running}
+@media(prefers-reduced-motion:no-preference) {
+  .signal-hero[data-motion="running"][data-channel="sales"] .port-sales .route-flash,
+  .signal-hero[data-motion="running"][data-channel="support"] .port-support .route-flash,
+  .signal-hero[data-motion="running"][data-channel="dispatch"] .port-dispatch .route-flash {animation:trace-port 3.5s ease-out infinite}
+}
+@media(max-width:1100px) and (min-width:801px) {
+  .signal-project {margin-left:12px}
+  .signal-hero {grid-template-columns:minmax(0,1fr) minmax(0,1.04fr)}
+  .receiver-head {flex-wrap:wrap;gap:0 8px}
+}
+@media(max-width:620px) {
+  .signal-hero {grid-template-columns:minmax(0,1fr);grid-template-areas:"intro" "instrument" "receiver";padding-top:32px;row-gap:18px}
+  .signal-intro h1 {font-size:clamp(2.95rem,11.4vw,4.4rem);max-width:12ch;letter-spacing:-.04em}
+  .signal-intro p {margin:14px 0 20px}
+  .signal-figure {width:100%;max-width:420px}
+  .signal-figure .instrument-caption {max-width:100%}
+  .receiver {width:100%;max-width:420px;margin:auto}
+  .record-result {font-size:1rem}
+  .port-type {font-size:22px}
+}
+.port-hit {fill:transparent;stroke:none;pointer-events:all}
+.signal-port:has(.port-label[role="button"]) {cursor:pointer}
+.port-label:focus {outline:none}
+.port-label:focus-visible .port-hit {stroke:var(--color-focus);stroke-width:2}
+.signal-port:is(:hover,:focus-within) .port-type {fill:var(--port-color);text-decoration:underline}

@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="theme-color" content="#09131d">
+    <meta name="description" content="NeuralForce designs custom AI agents for sales outreach, support, dispatch and scheduling.">
+    <title>NeuralForce | Architect’s Desk</title>
+    <link rel="icon" href="assets/brand.svg">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="architects-desk.css">
+    <script src="architects-desk.js" defer></script>
+    <script src="interactions.js" defer>
+    </script>
+    <noscript>
+      <style>.route-picker,.save-brief{display:none}</style>
+    </noscript>
+  </head>
+  <body class="studio" id="top">
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="topbar">
+      <div class="wide horizontal">
+        <a class="brand" href="#top" aria-label="NeuralForce home">
+          <svg class="mark" viewBox="0 0 40 30" aria-hidden="true">
+            <path d="M2 24 11 5h5l9 14 7-14h5L26 28h-4L12 13 6 26H2z" fill="currentColor"/>
+            <path d="m15 3 4-1 5 8-2 5z" fill="currentColor"/>
+          </svg>
+          <span>NeuralForce</span>
+        </a>
+        <nav aria-label="Main navigation">
+          <a href="#workflows">Services</a>
+          <a href="#approach">The practice</a>
+          <a class="nav-cta" href="#brief">Project brief</a>
+        </nav>
+        <details class="mobile-menu">
+          <summary aria-label="Navigation menu">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M3 7h18M3 12h18M3 17h18"/>
+            </svg>
+          </summary>
+          <nav aria-label="Mobile navigation">
+            <a href="#workflows">Services</a>
+            <a href="#approach">Approach</a>
+            <a href="#brief">Project brief</a>
+          </nav>
+        </details>
+      </div>
+    </header>
+    <main id="main">
+      <section class="studio-hero wide">
+        <details class="studio-photo desk-folio" id="working-drawing">
+          <summary class="folio-cover">
+            <img src="assets/drafting-table.webp" width="1536" height="1024" alt="Steel compass and yellow pencil on a blue engineering drawing">
+            <span class="folio-handle">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="m2 6 7-2 7 2 6-2v14l-6 2-7-2-7 2zM9 4v14m7-12v14"/></svg>
+              <span class="unfold-label">Unfold working drawing</span><span class="refold-label">Fold drawing away</span>
+            </span>
+          </summary>
+          <div class="paper-holder">
+            <div class="tracing-sheet">
+              <span class="sheet-registration" aria-hidden="true"></span>
+              <div class="draft-title"><span>Field dispatch</span><span>Working drawing</span></div>
+              <h2>Who takes the job?</h2>
+              <div class="draft-diagram">
+                <svg viewBox="0 0 360 130" role="img" aria-labelledby="draft-title draft-desc">
+                  <title id="draft-title">Dispatch decision tree</title>
+                  <desc id="draft-desc">When a request arrives, check for a qualified crew. If one is available, propose a visit. Otherwise send it to dispatch for review.</desc>
+                  <g class="draft-construction"><path d="M4 64H356M146 4v121M255 6v114"/></g>
+                  <g class="draft-traces" pathLength="1">
+                    <path pathLength="1" d="M14 66H89"/>
+                    <path pathLength="1" d="m89 66 56-39 56 39-56 39Z"/>
+                    <path pathLength="1" d="M201 66h26V25h39"/>
+                    <path pathLength="1" d="M227 66v44h39"/>
+                  </g>
+                  <g class="draft-nodes"><circle cx="14" cy="66" r="3"/><circle cx="266" cy="25" r="3"/><circle cx="266" cy="110" r="3"/></g>
+                  <g class="draft-type"><text x="9" y="53">Request</text><text class="decision" x="145" y="63" text-anchor="middle">Crew</text><text class="decision" x="145" y="81" text-anchor="middle">available?</text><text class="qualifier" x="233" y="19">Yes</text><text class="qualifier" x="233" y="104">No</text><text x="274" y="30">Offer a slot</text><text x="274" y="115">Escalate</text></g>
+                </svg>
+              </div>
+              <p class="pencil-note"><svg viewBox="0 0 40 25" aria-hidden="true"><path pathLength="1" d="M38 20C18 23 9 16 7 4m-4 9L7 3l9 8"/></svg>The dispatcher has the final say.</p>
+              <a class="use-drawing" href="#brief">Use this example in my brief</a>
+            </div>
+          </div>
+        </details>
+        <div class="studio-intro">
+          <h1>Where does<br>work get stuck?</h1>
+          <p>I’m a developer and AI architect. I design agents around the decisions your team makes every day.</p>
+          <a class="button" href="#brief">Describe a bottleneck</a>
+        </div>
+      </section>
+      <section class="studio-services wide" id="workflows">
+        <h2>Work I can take<br>off your desk.</h2>
+        <div class="service-accordions">
+          <details open data-service="sales">
+            <summary>Outbound outreach<span class="toggle-sign" aria-hidden="true">
+            </span>
+          </summary>
+          <p>A sales agent researches a prospect and drafts the next message for your rep.</p>
+        </details>
+        <details data-service="support">
+          <summary>Inbound support<span class="toggle-sign" aria-hidden="true">
+          </span>
+        </summary>
+        <p>An intake agent collects missing details and routes a case summary to the right person.</p>
+      </details>
+      <details data-service="dispatch">
+        <summary>Dispatch and scheduling<span class="toggle-sign" aria-hidden="true">
+        </span>
+      </summary>
+      <p>An agent checks crew skills and calendar availability. Your dispatcher confirms the assignment.</p>
+    </details>
+  </div>
+</section>
+<section class="studio-practice" id="approach">
+  <div class="wide practice-inner">
+    <h2>The practice</h2>
+    <div>
+      <p class="practice-opening">I run NeuralForce as an independent AI architecture practice.</p>
+      <p>You work directly with me, from mapping the first handoff to testing the agent with your team.</p>
+    </div>
+  </div>
+</section>
+<section class="brief wide" id="brief" aria-labelledby="brief-title">
+  <div>
+    <h2 id="brief-title">Bring me one bottleneck.</h2>
+    <p>Describe what starts the work and who takes it next.</p>
+  </div>
+  <form class="brief-form">
+    <label class="brief-service-label" for="brief-service">Workflow focus</label>
+      <select id="brief-service" name="service">
+        <option value="other">A different workflow</option>
+        <option value="sales">Outbound sales</option>
+        <option value="support">Inbound support</option>
+        <option value="dispatch">Dispatch and scheduling</option>
+      </select>
+      <p class="brief-attachment" role="status" hidden></p>
+      <label for="workflow-note">Your workflow</label>
+    <textarea id="workflow-note" name="workflow" rows="3" required maxlength="2400" placeholder="When a service request arrives, our dispatcher…"></textarea>
+    <button class="button save-brief" type="submit">Download brief (.txt)</button>
+    <noscript>
+      <p>Copy your notes to save a project brief.</p>
+    </noscript>
+    <p class="form-status" role="status"></p>
+  </form>
+</section>
+</main>
+<footer>
+  <div class="wide footer-line">
+    <a class="brand" href="#top" aria-label="NeuralForce home">
+      <svg class="mark" viewBox="0 0 40 30" aria-hidden="true">
+        <path d="M2 24 11 5h5l9 14 7-14h5L26 28h-4L12 13 6 26H2z" fill="currentColor"/>
+        <path d="m15 3 4-1 5 8-2 5z" fill="currentColor"/>
+      </svg>
+      <span>NeuralForce</span>
+    </a>
+    <a href="#top">Back to top</a>
+    <a class="review-link" href="../index.html">Compare concepts</a>
+  </div>
+</footer>
+</body>
+</html>
